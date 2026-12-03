@@ -35,7 +35,7 @@ export default {
   // ],
   links: [
     { label: 'App Store', href: 'https://apps.apple.com/ch/app/pressiert-swiss-departures/id6826639490?l=en-GB' }
-  ]
+  ],
 
   // Longer write-up, shown under the description on the project page. Write
   // it as paragraphs: <p>…</p>, one per paragraph, inside <> … </>.
