@@ -22,7 +22,7 @@ export default {
 
   // Row "status" in the title block. Free text, e.g. 'Live', 'In development',
   // 'Beta', 'Retired'.
-  status: 'Beta',
+  status: 'Public',
 
   // Row "stack" in the title block: what it is built with. Free text.
   // stack: 'SwiftUI, WidgetKit, watchOS',
@@ -33,6 +33,9 @@ export default {
   //   { label: 'App Store', href: 'https://apps.apple.com/app/id0000000000' },
   //   { label: 'Source', href: 'https://github.com/hephaistos-io/pressiert' },
   // ],
+  links: [
+    { label: 'App Store', href: 'https://apps.apple.com/ch/app/pressiert-swiss-departures/id6826639490?l=en-GB' }
+  ]
 
   // Longer write-up, shown under the description on the project page. Write
   // it as paragraphs: <p>…</p>, one per paragraph, inside <> … </>.
